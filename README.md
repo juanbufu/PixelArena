@@ -1,32 +1,23 @@
 # PixelArena
-An internet game I'm developing now.Server-side is deployed on Tencent cloud server.Client-side uses ip and port to connect.It's not finished and I'll continuously add diffrent roles/weapons/maps.
 
-2D shooting game.
-You can choose your hero to fight against others,each hero has different abilities and properties.
+**English (primary)** | [简体中文](README.zh-CN.md)
 
-Using lock-frame algorithm to make clients synchronized. 
+A multiplayer 2D shooting game built with Unity. Players choose heroes with different abilities and fight across a selection of maps.
 
-Database choose MySQL on the server-side.
+The project uses frame synchronization and a MySQL-backed server. The original server was deployed on Tencent Cloud, with clients connecting by IP address and port. Local testing requires server-side configuration, including the server address.
 
-WAN connection is not perfect,I'd change TCP to UDP recently ,trying to solve the slightly unsynchronized problem.
+## Development notes
 
-LAN connection is much better,nealy perfect.But if you want to try,you have to set things up on the server-side like changing ip addrss;
+The early version had better synchronization over LAN than WAN. The update history records a later switch from TCP to UDP for operation-code transmission.
 
----------------------------------------------
+### Update 1 — 2018-03-14
 
-Update 1 - 2018.3.14
+- Three heroes and three colorful maps.
+- A fully designed UI.
+- [Demo video](https://v.qq.com/x/page/d0604cm50ej.html).
 
-  3 different rols and 3 colorful maps
-  
-  Full Designed UI
-  
-  Now call it a demo, see it here, https://v.qq.com/x/page/d0604cm50ej.html
-  
-  ---------------------------------------------
+### Update 3 — 2018-04-01
 
-Update 3 - 2018.4.1
+Operation-code transmission changed from TCP to UDP. The original update notes report that this largely resolved the earlier networking issues.
 
- Switch TCP to UDP while transforming operation code,basically solved the internet sort of problems
- 
-  ---------------------------------------------
-  
+The original README describes the project as unfinished, with further roles, weapons, and maps planned.
